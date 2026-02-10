@@ -1,0 +1,11 @@
+{
+  "name": "Project Name",
+  "description": "Project description",
+  "version": "0.1.0",
+  "url": "https://example.com",
+  "protocolVersion": "0.2.4",
+  "capabilities": {
+    "streaming": false
+  },
+  "skills": []
+}
