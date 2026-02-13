@@ -1,0 +1,13 @@
+# Claude Code local files (don't commit)
+settings.local.json
+*.local.json
+
+# Session data
+plans/
+projects/
+
+# Keep these in git:
+# - settings.json (project permissions and hooks)
+# - .mcp.json (project MCP servers)
+# - skills/ (project skills)
+# - hooks/ (project hooks)

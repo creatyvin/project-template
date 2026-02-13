@@ -8,4 +8,7 @@ See AGENTS.md in the project root for universal coding agent instructions.
 - Follow existing code patterns
 - Check `tasks/active/` for current work context
 - Read `docs/decisions/` before architecture changes
+- Read `docs/core/` for development standards (26 docs covering testing, security, performance, etc.)
 - Use type hints and write tests for new features
+- Trust Levels: 1 = auto-approve (UI, CRUD), 2 = AI review (API, logic), 3 = human review (auth, payments)
+- Run `./scripts/validate.sh` before committing
